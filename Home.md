@@ -1,1 +1,3 @@
-Welcome to the react-datetime wiki! BY: MOHAMMED ISRAIL
+bugcrowd https://bugcrowd.com/juniorhero
+
+Welcome to the react-datetime wiki! 
